@@ -20,6 +20,9 @@ const vehicles = [
     type: "Sedan",
     price: 1200000,
   },
+
+
+  
   {
     id: 3,
     vehicleName: "Tata Nexon",
