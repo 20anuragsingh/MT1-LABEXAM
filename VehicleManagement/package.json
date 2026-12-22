@@ -1,0 +1,14 @@
+{
+  "name": "vehicle-management",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vehicle management examples using Node.js HTTP and Express",
+  "scripts": {
+    "start:http": "node httpServer.js",
+    "start:express": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
